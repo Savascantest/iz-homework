@@ -1,0 +1,600 @@
+{
+  "id": "2026-12-09-z4m8q2v7n5kd",
+  "student": "Iz",
+  "date": "2026-12-09",
+  "dateLabel": "9 Dec 2026",
+  "title": "Past Stories: Actions and Order",
+  "subtitle": "Use past simple and past continuous clearly, and build a story with useful sequence words.",
+  "policyVersion": "iz-lesson-based-reinforcement@1",
+  "templateContractVersion": "iz-seven-section-interactive@1",
+  "assessmentPolicyVersion": "iz-ten-question-feedback@1",
+  "sections": [
+    {
+      "id": "notes",
+      "label": "Lesson Notes",
+      "title": "What we practised",
+      "intro": "This lesson compared finished past events with actions in progress. We used when and while in short stories, read two unusual stories, and reviewed sequence language.",
+      "cards": [
+        {
+          "title": "Finished or in progress?",
+          "text": "Use past simple for a completed event and past continuous for an action that was happening around that event."
+        },
+        {
+          "title": "Story links",
+          "text": "First, next, afterwards and eventually help a listener follow your story."
+        },
+        {
+          "title": "Your existing writing",
+          "text": "Send your teacher screenshots of the writing homework when it is ready for feedback."
+        }
+      ]
+    },
+    {
+      "id": "grammar",
+      "label": "Grammar",
+      "title": "Past simple and past continuous",
+      "patterns": [
+        {
+          "label": "A finished event",
+          "parts": [
+            "I",
+            "missed",
+            "the bus yesterday."
+          ],
+          "explanation": "Past simple tells us about a completed action."
+        },
+        {
+          "label": "An action in progress",
+          "parts": [
+            "I",
+            "was waiting",
+            "when the bus arrived."
+          ],
+          "explanation": "Past continuous gives the background action that was already happening."
+        },
+        {
+          "label": "Two actions in a story",
+          "parts": [
+            "While I was walking",
+            "home,",
+            "I found my keys."
+          ],
+          "explanation": "While often introduces the longer action; the shorter completed event can use past simple."
+        }
+      ],
+      "questions": [
+        {
+          "id": "g1",
+          "q": "I ___ dinner when the doorbell rang.",
+          "opt": [
+            "cooked",
+            "was cooking",
+            "cook",
+            "am cooking"
+          ],
+          "a": 1,
+          "explanation": "Was cooking shows the action already in progress when the doorbell rang."
+        },
+        {
+          "id": "g2",
+          "q": "While we ___ home, we saw a small café.",
+          "opt": [
+            "were walking",
+            "walked",
+            "walk",
+            "are walking"
+          ],
+          "a": 0,
+          "explanation": "Were walking is the background action that was happening at that time."
+        },
+        {
+          "id": "g3",
+          "q": "My colleague ___ me after the meeting.",
+          "opt": [
+            "was calling",
+            "calls",
+            "called",
+            "call"
+          ],
+          "a": 2,
+          "explanation": "Called is past simple for one completed action after the meeting."
+        },
+        {
+          "id": "g4",
+        "q": "Choose the correct weather story sentence.",
+          "opt": [
+            "I was waiting when I saw the train.",
+            "I was wait when I saw the train.",
+            "I waited when I was saw the train.",
+            "I was waiting when I was saw the train."
+          ],
+          "a": 0,
+          "explanation": "Was waiting gives the action in progress; saw is the completed event."
+        },
+        {
+          "id": "g5",
+          "q": "The lights went out while I ___ an email.",
+          "opt": [
+            "write",
+            "was writing",
+            "wrote",
+            "am writing"
+          ],
+          "a": 1,
+          "explanation": "Was writing describes the activity that was happening when the lights went out."
+        }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "label": "Vocabulary",
+      "title": "Words from the stories",
+      "cards": [
+        {
+          "title": "realise",
+          "meaning": "to begin to understand something",
+          "example": "I realised that I had the wrong meeting time."
+        },
+        {
+          "title": "tomb",
+          "meaning": "a place where an important person is buried",
+          "example": "The guide showed us an old tomb near the museum."
+        },
+        {
+          "title": "kayak",
+          "meaning": "a small narrow boat moved with a paddle",
+          "example": "We hired a kayak on our holiday."
+        },
+        {
+          "title": "afterwards",
+          "meaning": "after that",
+          "example": "We finished the call and afterwards I wrote the notes."
+        },
+        {
+          "title": "eventually",
+          "meaning": "in the end, after some time",
+          "example": "Eventually, the team found the missing file."
+        },
+        {
+          "title": "a few weeks later",
+          "meaning": "some weeks after an earlier event",
+          "example": "A few weeks later, they met again."
+        },
+        {
+          "title": "three stories high",
+          "meaning": "with three floors",
+          "example": "Their office is three stories high."
+        },
+        {
+          "title": "experience",
+          "meaning": "something that happens to you",
+          "example": "The trip was a memorable experience."
+        }
+      ],
+      "questions": [
+        {
+          "id": "v1",
+          "q": "After checking the schedule, I ___ the meeting was tomorrow.",
+          "opt": [
+            "kayaked",
+            "realised",
+            "afterwards",
+            "tomb"
+          ],
+          "a": 1
+        },
+        {
+          "id": "v2",
+          "q": "The guide told us about an ancient ___ near the village.",
+          "opt": [
+            "tomb",
+            "experience",
+            "afterwards",
+            "realised"
+          ],
+          "a": 0
+        },
+        {
+          "id": "v3",
+          "q": "We used a ___ to cross the calm lake.",
+          "opt": [
+            "story",
+            "tomb",
+            "kayak",
+            "experience"
+          ],
+          "a": 2
+        },
+        {
+          "id": "v4",
+          "q": "First we had coffee; ___, we went back to work.",
+          "opt": [
+            "afterwards",
+            "tomb",
+            "kayak",
+            "realise"
+          ],
+          "a": 0
+        },
+        {
+          "id": "v5",
+          "q": "The internet was slow, but ___ the page opened.",
+          "opt": [
+            "tomb",
+            "eventually",
+            "kayak",
+            "three stories high"
+          ],
+          "a": 1
+        },
+        {
+          "id": "v6",
+          "q": "They started a new project, and ___ they showed us the result.",
+          "opt": [
+            "a few weeks later",
+            "a tomb",
+            "a kayak",
+            "realised"
+          ],
+          "a": 0
+        },
+        {
+          "id": "v7",
+          "q": "The hotel is ___, so it has three floors.",
+          "opt": [
+            "eventually",
+            "afterwards",
+            "three stories high",
+            "a few weeks later"
+          ],
+          "a": 2
+        },
+        {
+          "id": "v8",
+          "q": "The first day at my new job was a useful ___ .",
+          "opt": [
+            "experience",
+            "tomb",
+            "kayak",
+            "afterwards"
+          ],
+          "a": 0
+        },
+        {
+          "id": "v9",
+          "q": "We read the email and then ___ that the address was wrong.",
+          "opt": [
+            "tomb",
+            "realised",
+            "kayaked",
+            "afterwards"
+          ],
+          "a": 1
+        },
+        {
+          "id": "v10",
+          "q": "We went for a walk; ___, we made dinner at home.",
+          "opt": [
+            "tomb",
+            "kayak",
+            "eventually",
+            "afterwards"
+          ],
+          "a": 3
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "label": "Practice",
+      "title": "Build a clear short story",
+      "questions": [
+        {
+          "id": "p1",
+          "q": "Choose the best next sentence: “First, I opened the office. ___, I checked my email.”",
+          "opt": [
+            "Next",
+            "Tomb",
+            "Kayak",
+            "Experience"
+          ],
+          "a": 0,
+          "explanation": "Next introduces the following step in a sequence."
+        },
+        {
+          "id": "p2",
+          "q": "Choose the best reply: “I was walking home when I found a wallet.”",
+          "opt": [
+            "Eventually wallet.",
+            "What did you do afterwards?",
+            "I was found it.",
+            "At tomb."
+          ],
+          "a": 1,
+          "explanation": "This is a natural question that continues the story."
+        },
+        {
+          "id": "p3",
+          "q": "Choose the best ending: “The map was confusing, but ___ we found the museum.”",
+          "opt": [
+            "while",
+            "eventually",
+            "tomb",
+            "kayak"
+          ],
+          "a": 1,
+          "explanation": "Eventually means ‘in the end, after some time’."
+        },
+        {
+          "id": "p4",
+          "q": "Choose the clearest sentence for a daily story.",
+          "opt": [
+            "I was waiting for the bus when it arrived.",
+            "I was wait for the bus when it arrived.",
+            "I waited for the bus when it was arrive.",
+            "I was waiting for the bus when it was arrived."
+          ],
+          "a": 0,
+          "explanation": "Was waiting is the background action; arrived is the completed event."
+        },
+        {
+          "id": "p5",
+          "q": "Which word fits? “I sent the report. ___, my manager replied.”",
+          "opt": [
+            "Afterwards",
+            "Tomb",
+            "Kayak",
+            "Experience"
+          ],
+          "a": 0,
+          "explanation": "Afterwards links the next event in the sequence."
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "label": "Reading",
+      "title": "Two short story moments",
+      "readings": [
+        {
+          "title": "The late bus",
+          "text": "Nora was waiting for the bus after work when she realised that her phone battery was empty. While she was looking for a charger, a colleague arrived at the stop. They talked for a few minutes. Afterwards, the bus came, and they travelled home together.",
+          "questions": [
+            {
+              "id": "r1-1",
+              "q": "Where was Nora waiting?",
+              "opt": [
+                "At a bus stop",
+                "At a hotel",
+                "In a café",
+                "At a tomb"
+              ],
+              "a": 0
+            },
+            {
+              "id": "r1-2",
+              "q": "What did Nora realise?",
+              "opt": [
+                "Her phone battery was empty",
+                "The bus was early",
+                "Her colleague was away",
+                "The office was closed"
+              ],
+              "a": 0
+            },
+            {
+              "id": "r1-3",
+              "q": "What was Nora doing when her colleague arrived?",
+              "opt": [
+                "Looking for a charger",
+                "Cooking dinner",
+                "Writing a report",
+                "Using a kayak"
+              ],
+              "a": 0
+            },
+            {
+              "id": "r1-4",
+              "q": "Nora and her colleague travelled home together.",
+              "opt": [
+                "True",
+                "False"
+              ],
+              "a": 0
+            },
+            {
+              "id": "r1-5",
+              "q": "The bus arrived before the colleague.",
+              "opt": [
+                "True",
+                "False"
+              ],
+              "a": 1
+            }
+          ]
+        },
+        {
+          "title": "The small boat",
+          "text": "Last summer, Amir and his sister rented a kayak near their hotel. While they were crossing the lake, they saw a three-stories-high building on the hill. At first, they could not see the entrance. Eventually, they found a path and visited the building. It was a surprising experience.",
+          "questions": [
+            {
+              "id": "r2-1",
+              "q": "What did Amir and his sister rent?",
+              "opt": [
+                "A kayak",
+                "A car",
+                "A bus",
+                "A tent"
+              ],
+              "a": 0
+            },
+            {
+              "id": "r2-2",
+              "q": "Where was the building?",
+              "opt": [
+                "On a hill",
+                "Under the lake",
+                "At the airport",
+                "In the office"
+              ],
+              "a": 0
+            },
+            {
+              "id": "r2-3",
+              "q": "What were they doing when they saw the building?",
+              "opt": [
+                "Crossing the lake",
+                "Eating lunch",
+                "Looking for a charger",
+                "Sending a report"
+              ],
+              "a": 0
+            },
+            {
+              "id": "r2-4",
+              "q": "They found the entrance immediately.",
+              "opt": [
+                "True",
+                "False"
+              ],
+              "a": 1
+            },
+            {
+              "id": "r2-5",
+              "q": "The visit was surprising.",
+              "opt": [
+                "True",
+                "False"
+              ],
+              "a": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "label": "Listening",
+      "title": "Lesson listening review",
+      "intro": "No additional listening task is needed. Re-read the two story moments aloud and listen for the difference between the background action and the completed event.",
+      "questions": []
+    },
+    {
+      "id": "quiz",
+      "label": "Final Quiz",
+      "title": "Final quiz",
+      "questions": [
+        {
+          "id": "q1",
+          "q": "I ___ for the train when my friend called.",
+          "opt": [
+            "wait",
+            "waiting",
+            "was waiting",
+            "waited"
+          ],
+          "a": 2
+        },
+        {
+          "id": "q2",
+          "q": "While he ___ lunch, the delivery arrived.",
+          "opt": [
+            "was making",
+            "made",
+            "makes",
+            "is making"
+          ],
+          "a": 0
+        },
+        {
+          "id": "q3",
+          "q": "We ___ the correct address yesterday.",
+          "opt": [
+            "find",
+            "were finding",
+            "finds",
+            "found"
+          ],
+          "a": 3
+        },
+        {
+          "id": "q4",
+          "q": "First I checked the file; ___, I sent it.",
+          "opt": [
+            "tomb",
+            "afterwards",
+            "kayak",
+            "experience"
+          ],
+          "a": 1
+        },
+        {
+          "id": "q5",
+          "q": "The boat was a ___ .",
+          "opt": [
+            "realise",
+            "tomb",
+            "kayak",
+            "eventually"
+          ],
+          "a": 2
+        },
+        {
+          "id": "q6",
+          "q": "Choose the natural sentence.",
+          "opt": [
+            "I was driving when it started to rain.",
+            "I was drive when it started to rain.",
+            "I drove when it was start to rain.",
+            "I was driving when it was started to rain."
+          ],
+          "a": 0
+        },
+        {
+          "id": "q7",
+          "q": "___, we found the missing document after a long search.",
+          "opt": [
+            "Eventually",
+            "A tomb",
+            "A kayak",
+            "Three stories high"
+          ],
+          "a": 0
+        },
+        {
+          "id": "q8",
+          "q": "The museum is ___, so it has three floors.",
+          "opt": [
+            "afterwards",
+            "a few weeks later",
+            "a tomb",
+            "three stories high"
+          ],
+          "a": 3
+        },
+        {
+          "id": "q9",
+          "q": "What did you do ___ the meeting?",
+          "opt": [
+            "afterwards",
+            "tomb",
+            "kayak",
+            "experience"
+          ],
+          "a": 0
+        },
+        {
+          "id": "q10",
+          "q": "Which sentence continues a story clearly?",
+          "opt": [
+            "Eventually tomb.",
+            "I was realised the answer.",
+            "Then I called the customer back.",
+            "I was call the customer back."
+          ],
+          "a": 2
+        }
+      ]
+    }
+  ]
+}
